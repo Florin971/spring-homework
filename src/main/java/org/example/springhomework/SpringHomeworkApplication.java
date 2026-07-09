@@ -7,7 +7,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class SpringHomeworkApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(SpringHomeworkApplication.class, args);
-    }
 
+        System.out.println("Starting homework 15");
+        SpringApplication.run(SpringHomeworkApplication.class, args);
+
+
+    }
 }
